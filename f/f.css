@@ -1,4 +1,10 @@
-@font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh800.woff2) format('woff2');unicode-range:U+3131-3163}
+@font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xsym1.woff2) format('woff2');unicode-range:U+B7,U+D7,U+2018-2019,U+2026,U+2190-2193,U+2212,U+22EE-22EF,U+25B2,U+2605-2606,U+2665}
+@font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xsym1.woff2) format('woff2');unicode-range:U+B7,U+D7,U+2018-2019,U+2026,U+2190-2193,U+2212,U+22EE-22EF,U+25B2,U+2605-2606,U+2665}
+@font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xsym1.woff2) format('woff2');unicode-range:U+B7,U+D7,U+2018-2019,U+2026,U+2190-2193,U+2212,U+22EE-22EF,U+25B2,U+2605-2606,U+2665}
+@font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xsym0.woff2) format('woff2');unicode-range:U+25B2,U+25B8,U+2605-2606}
+@font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xsym0.woff2) format('woff2');unicode-range:U+25B2,U+25B8,U+2605-2606}
+@font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xsym0.woff2) format('woff2');unicode-range:U+25B2,U+25B8,U+2605-2606}
+@font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh800.woff2) format('woff2');unicode-range:U+3131-318E}
 @font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh801.woff2) format('woff2');unicode-range:U+AC00-AEBB}
 @font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh802.woff2) format('woff2');unicode-range:U+AEBC-B177}
 @font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh803.woff2) format('woff2');unicode-range:U+B178-B433}
@@ -15,7 +21,7 @@
 @font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh814.woff2) format('woff2');unicode-range:U+CF8C-D247}
 @font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh815.woff2) format('woff2');unicode-range:U+D248-D503}
 @font-face{font-family:'Hahmlet';font-weight:800;font-display:swap;src:url(xh816.woff2) format('woff2');unicode-range:U+D504-D7A3}
-@font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi600.woff2) format('woff2');unicode-range:U+3131-3163}
+@font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi600.woff2) format('woff2');unicode-range:U+3131-318E}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi601.woff2) format('woff2');unicode-range:U+AC00-AEBB}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi602.woff2) format('woff2');unicode-range:U+AEBC-B177}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi603.woff2) format('woff2');unicode-range:U+B178-B433}
@@ -32,7 +38,7 @@
 @font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi614.woff2) format('woff2');unicode-range:U+CF8C-D247}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi615.woff2) format('woff2');unicode-range:U+D248-D503}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:600;font-display:swap;src:url(xi616.woff2) format('woff2');unicode-range:U+D504-D7A3}
-@font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xi700.woff2) format('woff2');unicode-range:U+3131-3163}
+@font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xi700.woff2) format('woff2');unicode-range:U+3131-318E}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xi701.woff2) format('woff2');unicode-range:U+AC00-AEBB}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xi702.woff2) format('woff2');unicode-range:U+AEBC-B177}
 @font-face{font-family:'IBM Plex Sans KR';font-weight:700;font-display:swap;src:url(xi703.woff2) format('woff2');unicode-range:U+B178-B433}
